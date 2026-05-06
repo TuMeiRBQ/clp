@@ -1,0 +1,10 @@
+prefix=/home/liuzhipeng/clp_shared
+libdir=/home/liuzhipeng/projects/clp/build_shared/CoinUtils/2.11.13/src
+
+Name: CoinUtils
+Description: COIN-OR Utilities
+URL: https://projects.coin-or.org/CoinUtils
+Version: 2.11.13
+Libs: ${libdir}/libCoinUtils.la -lz -lm 
+Cflags: -I/home/liuzhipeng/projects/clp/CoinUtils/CoinUtils/src -I/home/liuzhipeng/projects/clp/build_shared/CoinUtils/2.11.13/src
+Requires: 

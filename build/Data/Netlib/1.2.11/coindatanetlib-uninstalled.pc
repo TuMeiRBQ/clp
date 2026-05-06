@@ -1,0 +1,8 @@
+datadir=/home/liuzhipeng/projects/clp/build/Data/Netlib/1.2.11
+
+Name: Netlib
+Description: Netlib models
+URL: https://projects.coin-or.org/svn/Data/Netlib
+Version: 1.2.11
+Libs:
+Cflags:

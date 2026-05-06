@@ -1,0 +1,10 @@
+prefix=/home/liuzhipeng/clp-static
+libdir=/home/liuzhipeng/projects/clp/build/Clp/1.17.8/src/OsiClp
+
+Name: OsiClp
+Description: COIN-OR Open Solver Interface for CLP
+URL: https://projects.coin-or.org/Osi
+Version: 1.17.8
+Libs: ${libdir}/libOsiClp.la 
+Cflags: -I/home/liuzhipeng/projects/clp/Clp/Clp/src/OsiClp
+Requires: clp osi 

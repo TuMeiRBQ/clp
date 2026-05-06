@@ -1,0 +1,10 @@
+prefix=/home/liuzhipeng/clp_shared
+libdir=/home/liuzhipeng/projects/clp/build_shared/Osi/0.108.12/src/Osi
+
+Name: Osi
+Description: COIN-OR Open Solver Interface
+URL: https://projects.coin-or.org/Osi
+Version: 0.108.12
+Libs: ${libdir}/libOsi.la 
+Cflags: -I/home/liuzhipeng/projects/clp/Osi/Osi/src/Osi -I/home/liuzhipeng/projects/clp/build_shared/Osi/0.108.12/src/Osi
+Requires: coinutils 

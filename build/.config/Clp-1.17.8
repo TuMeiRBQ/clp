@@ -1,0 +1,7 @@
+--enable-static
+ADD_LDFLAGS=-static
+--disable-shared
+ADD_CXXFLAGS=-O3 -march=native -DNDEBUG
+--with-lapack-lib=-lopenblas -lgfortran -lm -lpthread
+ADD_CFLAGS=-O3 -march=native -DNDEBUG
+--with-blas-lib=-lopenblas -lgfortran -lm -lpthread

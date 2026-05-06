@@ -1,0 +1,1 @@
+-L/home/liuzhipeng/clp_shared/lib -lClpSolver -lClp -lCoinUtils -lz -lm  

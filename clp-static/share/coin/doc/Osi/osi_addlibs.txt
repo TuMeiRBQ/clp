@@ -1,0 +1,1 @@
+-L/home/liuzhipeng/clp-static/lib -lOsi -lCoinUtils -lz -lopenblas -lgfortran -lpthread -lm  

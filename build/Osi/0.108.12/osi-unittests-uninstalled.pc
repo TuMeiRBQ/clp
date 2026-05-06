@@ -1,0 +1,10 @@
+prefix=/home/liuzhipeng/clp-static
+libdir=/home/liuzhipeng/projects/clp/build/Osi/0.108.12/src/OsiCommonTest
+
+Name: OsiUnitTests
+Description: COIN-OR Open Solver Interface Common Unit Tests
+URL: https://projects.coin-or.org/Osi
+Version: 0.108.12
+Libs: ${libdir}/libOsiCommonTests.la
+Cflags: -I/home/liuzhipeng/projects/clp/Osi/Osi/src/OsiCommonTest
+Requires: osi

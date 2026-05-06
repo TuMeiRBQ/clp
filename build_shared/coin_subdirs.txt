@@ -1,0 +1,1 @@
+Data/Netlib/1.2.11 Data/Sample/1.2.13 CoinUtils/2.11.13 Osi/0.108.12 Clp/1.17.8 
